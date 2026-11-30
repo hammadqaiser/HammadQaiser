@@ -1,10 +1,8 @@
-## Hammad Qaiser
+<h1 align="left">Hammad Qaiser</h1>
 
-I'm a human. It seems worth saying these days.
+> I'm a human. It seems worth saying these days.
 
-In the age of AI, direction is more important than speed.
-
-I'm interested in security for LLM agents, multi-agent decision-making, and machine learning that runs in production. Currently, most of my time goes into one question: how to build and design a policy kernel for LLM agents?
+In the era of AI, direction is more important than speed. I'm interested in security for LLM agents, multi-agent decision-making, and machine learning that runs in production. Currently, most of my time goes into one question: how to build and design a policy kernel for LLM agents?
 
 ### SlashAgents: A policy kernel for LLM agents
 
@@ -24,7 +22,6 @@ is on [Hyperliquid's public explorer](https://app.hyperliquid-testnet.xyz/explor
 The code is private, but [slashagents-overview](https://github.com/hammadqaiser/slashagents-overview) explains how it
 works.
 
-Is it profitable? Not yet. Right now it's mostly very good at not trading. Maybe because trading is not my direction for now. 
 
 ### Other things I've made
 
@@ -37,9 +34,7 @@ Is it profitable? Not yet. Right now it's mostly very good at not trading. Maybe
   the heatwave arrive together.
 - **[HIWMA chatbot](https://github.com/hammadqaiser/hiwma-chatbot)**: answers questions about solid waste management
   from six engineering textbooks, with citations, so nobody has to read the six textbooks.
-- **[SlashMCP](https://github.com/hammadqaiser/slashmcp-multiagent-tool-execution-and-quant-server)**: gives agents real
-  market numbers and risk checks, so they stop doing maths in their heads I built it as a test version of the private SlashMCP, and I no longer maintain it.
-
+  
 I also built the back office a courier company runs on every day. That one is private too, but people would notice if
 it broke.
 
@@ -49,8 +44,8 @@ Python and Rust most days, TypeScript for the web, and SQL, C/C++ and Java when 
 and Cloudflare Workers to keep things running. PyTorch and TensorFlow Lite for models. EIP-712, Hyperliquid and Foundry
 on chain.
 
-### Say hi
+### Say Hi
 
 hammadqais2@gmail.com · [LinkedIn](https://www.linkedin.com/in/hammadslash) · Islamabad, Pakistan
 
-<sub>Written by me, not by my agents. They aren't allowed near the README either.</sub>
+<sub>Written by me, and by my agents. They are allowed near the README.</sub>
