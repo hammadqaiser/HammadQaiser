@@ -204,28 +204,38 @@ The back office of an international courier company in Islamabad. AI agents prop
 
 <img src="assets/ballot.svg" width="100%" alt="A ballot box. Agents may debate. Agents may propose. Only humans may vote.">
 
-<p align="center">
-<a href="https://github.com/hammadqaiser/hammadqaiser/issues/new?title=AYE%3A%20let%20the%20agent%20act&amp;body=I%20vote%20AYE%20on%20the%20Hammad%20Qaiser%20Bill%2C%20because%20...%20"><img src="assets/aye.svg" width="31%" alt="Vote AYE"></a>
-<a href="https://github.com/hammadqaiser/hammadqaiser/issues/new?title=NO%3A%20not%20yet&amp;body=I%20vote%20NO%20on%20the%20Hammad%20Qaiser%20Bill%2C%20because%20...%20"><img src="assets/no.svg" width="31%" alt="Vote NO and say why"></a>
-<a href="https://github.com/hammadqaiser/hammadqaiser/issues/new?title=Amendment%3A%20&amp;body=I%20would%20change%20this%20Bill%20like%20this%3A%20"><img src="assets/amend.svg" width="31%" alt="Suggest an amendment"></a>
-<a href="https://github.com/hammadqaiser/slashagents-overview"><img src="assets/evidence.svg" width="31%" alt="Show me the evidence first"></a>
-<a href="#user-content-the-debate"><img src="assets/abstain.svg" width="31%" alt="Abstain and read the play instead"></a>
-</p>
-
-<p align="center"><b>Live count</b><br><br>
-<a href="https://github.com/hammadqaiser/hammadqaiser/issues?q=is%3Aissue+in%3Atitle+AYE"><img src="https://img.shields.io/github/issues-search?query=repo%3Ahammadqaiser%2Fhammadqaiser%20is%3Aissue%20in%3Atitle%20AYE&amp;label=AYE&amp;style=for-the-badge&amp;color=1b2a49" alt="Number of AYE votes"></a>
-<a href="https://github.com/hammadqaiser/hammadqaiser/issues?q=is%3Aissue+in%3Atitle+NO"><img src="https://img.shields.io/github/issues-search?query=repo%3Ahammadqaiser%2Fhammadqaiser%20is%3Aissue%20in%3Atitle%20NO&amp;label=NO&amp;style=for-the-badge&amp;color=b42318" alt="Number of NO votes"></a></p>
+**Cast it here.** Click one. No account needed.
 
 <details>
-<summary><b>🗳️ &nbsp;How voting works</b></summary>
+<summary><b>✅ &nbsp;AYE</b> &nbsp;let the agent act</summary>
 <br>
+<img src="assets/v_aye.svg" width="100%" alt="Approved. That was quick. Did you check the reason, or did you just click?">
 
-1. Click **AYE** or **NO**. GitHub opens a form with your vote already written.
-2. Add your reason. It does not have to be true, but I will wonder.
-3. Submit. Your vote is public, and the count above goes up by itself.
+Do not worry, it is an easy thing to do. That is the problem I work on. When an AI agent gives you a good reason, how do you know that it is the true one?
+</details>
 
-A good **NO** is worth more to me than a polite **AYE**. The best one gets an answer from me, not from an agent.
+<details>
+<summary><b>❌ &nbsp;NO</b> &nbsp;not yet</summary>
+<br>
+<img src="assets/v_no.svg" width="100%" alt="Refused. Good. Somebody has to. In my system, every refusal must say why.">
 
+So, why? A good NO is worth more to me than a polite AYE. **[Tell me on LinkedIn](https://www.linkedin.com/in/hammadslash)** or **[on X](https://x.com/hammadslash)**. You get an answer from me, not from an agent.
+</details>
+
+<details>
+<summary><b>🔍 &nbsp;SHOW ME</b> &nbsp;evidence first</summary>
+<br>
+<img src="assets/v_show.svg" width="100%" alt="Pending. The best answer in the room. Evidence first, then the button.">
+
+**[Here is the evidence](https://github.com/hammadqaiser/slashagents-overview)**: how the kernel works, what was attacked, and the three targets it missed. Yes, I wrote those down too.
+</details>
+
+<details>
+<summary><b>🤷 &nbsp;ABSTAIN</b> &nbsp;I was only passing by</summary>
+<br>
+<img src="assets/v_abstain.svg" width="100%" alt="Noted. You read all the way down here. The kernel calls that interest.">
+
+You are always welcome. There is **[a very short play](#user-content-the-debate)** during the interval, if you missed it.
 </details>
 
 ---
