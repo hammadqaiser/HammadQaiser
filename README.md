@@ -2,7 +2,7 @@
 
 > In my system, an AI agent must write a **Bill** before it may act: what it wants, why, and what can go wrong. No Bill, no order. So here is mine. **You are the parliament.**
 
-<p align="center"><b><a href="#first-reading">First reading</a> · <a href="#the-debate">The debate</a> · <a href="#the-division">The division</a> · <a href="#schedules">Schedules</a> · <a href="#your-vote">Your vote</a></b></p>
+<p align="center"><b><a href="#user-content-first-reading">First reading</a> · <a href="#user-content-the-debate">The debate</a> · <a href="#user-content-the-division">The division</a> · <a href="#user-content-schedules">Schedules</a> · <a href="#user-content-your-vote">Your vote</a></b></p>
 
 <img src="assets/stages.svg" width="100%" alt="First reading done. The debate done. The division done. Your assent: waiting for you.">
 
@@ -209,7 +209,7 @@ The back office of an international courier company in Islamabad. AI agents prop
 <a href="https://github.com/hammadqaiser/hammadqaiser/issues/new?title=NO%3A%20not%20yet&amp;body=I%20vote%20NO%20on%20the%20Hammad%20Qaiser%20Bill%2C%20because%20...%20"><img src="assets/no.svg" width="31%" alt="Vote NO and say why"></a>
 <a href="https://github.com/hammadqaiser/hammadqaiser/issues/new?title=Amendment%3A%20&amp;body=I%20would%20change%20this%20Bill%20like%20this%3A%20"><img src="assets/amend.svg" width="31%" alt="Suggest an amendment"></a>
 <a href="https://github.com/hammadqaiser/slashagents-overview"><img src="assets/evidence.svg" width="31%" alt="Show me the evidence first"></a>
-<a href="#the-debate"><img src="assets/abstain.svg" width="31%" alt="Abstain and read the play instead"></a>
+<a href="#user-content-the-debate"><img src="assets/abstain.svg" width="31%" alt="Abstain and read the play instead"></a>
 </p>
 
 <p align="center"><b>Live count</b><br><br>
